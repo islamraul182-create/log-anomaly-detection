@@ -1,0 +1,22 @@
+region,variant,canonical
+A,getting,receiving
+A,got,received
+A,sent,serving
+A,dropping,deleting
+B,acknowledging,receiving
+B,accepted,received
+B,delivered,serving
+B,erasing,deleting
+C,retrieving,receiving
+C,retrieved,received
+C,processed,serving
+C,purging,deleting
+B,success,succeeded
+B,fault,exception
+B,failure,exception
+C,verification ok,succeeded
+C,errcase,exception
+C,exception case,exception
+A,passed,succeeded
+A,err,exception
+A,error,exception
